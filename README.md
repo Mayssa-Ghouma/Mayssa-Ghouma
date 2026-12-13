@@ -107,21 +107,7 @@ class MayssaGhouma:
 **Technologies:** Microsoft Fabric, Python, Power BI, Prophet.
 
 </td>
-<td width="50%" valign="top">
 
-### 🤖 DW-Agent — Autonomous Data Forge
-
-**An intelligent Data Warehouse generation system.**
-
-- Automated CSV data processing.
-- Data profiling and relationship discovery.
-- Automatic Star Schema generation.
-- Physical Data Warehouse creation.
-- Natural Language to SQL and visualization.
-
-**Technologies:** Python, Pandas, DuckDB, NetworkX, FastAPI.
-
-</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
